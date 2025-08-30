@@ -243,6 +243,11 @@ int main(){
 			case 6:
 				playprev();
 				break;
+			case 7:
+				break;
+			default:
+				printf("\nInvalid choice!!\n");
+				break;
 		}	
 		printf("\nEnter your choice:");
 		scanf("%d",&choice);
