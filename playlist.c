@@ -205,7 +205,7 @@ void playsong(){
 	printf("\nThe song id: %d",current->id);
 	printf("\nThe title of the song: %s",current->title);
 	printf("\nThe artist of the song: %s",current->artist);
-	printf("\nThe duration of the song is: %d seconds",current->duration);
+	printf("\nThe duration of the song is:%d minutes :%d seconds",current->duration/60,current->duration%60);
     system(command);
 	
 }
