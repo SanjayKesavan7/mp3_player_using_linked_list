@@ -71,7 +71,7 @@ void addsong(){
 
 void removesong(int n){
 
-	//performs linked list deletion and performs the removal of song
+	//removes the song
 	if(front == NULL){
 	
 		printf("No songs added so far!!");
