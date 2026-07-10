@@ -154,7 +154,7 @@ void playnext(){
     sprintf(command,"start \"\" \"%s\"", current->filePath);
 
 	
-	printf("\nPlaying the song....");
+	printf("Playing your requested song...");
 	printf("\nThe song id: %d",current->id);
 	printf("\nThe title of the song: %s",current->title);
 	printf("\nThe artist of the song: %s",current->artist);
@@ -165,6 +165,7 @@ void playnext(){
 }
 void playprev(){
 
+	//checks the linked list and plays the previous song
     if (current == NULL) {
         printf("\nNo song is currently playing.");
         return;
@@ -192,6 +193,7 @@ void playprev(){
 }
 void playsong(){
     
+	//plays the song
     char command[300];
     current = front;
     FILE *fp = fopen(current->filePath, "r");
@@ -205,6 +207,7 @@ void playsong(){
 	printf("\nThe song id: %d",current->id);
 	printf("\nThe title of the song: %s",current->title);
 	printf("\nThe artist of the song: %s",current->artist);
+	// team mate's change
 	printf("\nThe duration of the song is:%d minutes :%d seconds",current->duration/60,current->duration%60);
     system(command);
 	
