@@ -264,5 +264,8 @@ int main(){
 	return 0; 
 
 }
+void shufflePlaylist() {
+    printf("Shuffle feature coming soon!\n");
+}
 //first commit for DevOps
 
